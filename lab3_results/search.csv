@@ -1,0 +1,7 @@
+﻿params,RMSE_CV,rank_test_score
+"{'regressor__model__min_samples_leaf': 5, 'regressor__model__max_depth': None}",228419.34781046864,1
+"{'regressor__model__min_samples_leaf': 5, 'regressor__model__max_depth': 9}",229142.24730497928,2
+"{'regressor__model__min_samples_leaf': 5, 'regressor__model__max_depth': 6}",239429.53224805315,3
+"{'regressor__model__min_samples_leaf': 20, 'regressor__model__max_depth': 16}",242277.44427672474,4
+"{'regressor__model__min_samples_leaf': 2, 'regressor__model__max_depth': 12}",243470.53398988882,5
+"{'regressor__model__min_samples_leaf': 2, 'regressor__model__max_depth': 6}",245749.47593483035,6

@@ -1,0 +1,13 @@
+{
+  "best_model": "Decision Tree",
+  "params": {
+    "regressor__model__min_samples_leaf": 5,
+    "regressor__model__max_depth": null
+  },
+  "cv_rmse": 228419.34781046864,
+  "text_weight": 0.4,
+  "train_rows": 5407,
+  "test_rows": 1352,
+  "fit_rows": 4055,
+  "validation_rows": 1352
+}
